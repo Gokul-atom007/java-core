@@ -1,0 +1,16 @@
+package Jdbc;
+
+import java.sql.Connection;
+
+import JDBC.DBConnection;
+public class TestConnection1 {
+public static void main(String[] args) {
+	Connection con=DBConnection.getConnection();
+	if(con!=null) {
+		System.out.println("jdbc connection success");
+	}
+	else {
+		System.out.println("not connected");
+	}
+}
+}

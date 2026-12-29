@@ -1,0 +1,14 @@
+package NestedTry;
+
+public class Null {
+	public static void main(String[] args) {
+		String name=null;
+		try {
+			System.out.println(name);
+		}
+		catch(NullPointerException e) {
+			System.out.println(e.getMessage());
+		}
+	}
+
+}

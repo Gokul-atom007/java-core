@@ -1,0 +1,21 @@
+package JDBC;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+public class DBConnection {
+	private static final String URL="";
+	private static final String USER="";
+	private static final Sting PASSWORD="";
+	Connection con=null;
+	try {
+		Class.forName(URL);
+		con=DriverManager.getConnection(URL,USER,PASSWORD);
+		
+		System.out.println("data base created");
+	}
+	catch(ClassNotFoundExceptoin | SQLException e){
+		e.printStackTrace();
+	}
+	return con;
+
+}
